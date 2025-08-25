@@ -1,6 +1,6 @@
-<<<<<<< HEAD
+
 This the line I have adde to cong=flict 
 
-=======
 Anothe dec added the latest code in it 
->>>>>>> bf51392ae5ac4a63b950db17880ee54a31154a0c
+
+
